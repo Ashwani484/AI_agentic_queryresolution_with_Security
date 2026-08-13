@@ -1,0 +1,171 @@
+2026-08-11 22:30:48,590 [INFO] Fetching Stock Tickers from Input JSON file
+2026-08-11 22:30:50,450 [INFO] --- Full .info Dictionary for MMTC.NS ---Info data has created
+2026-08-11 22:30:50,483 [INFO]                                              Value stocks
+Metric                                                   
+address1                             Scope Complex   MMTC
+address2  Core -1 7, Institutional Area Lodhi Road   MMTC
+2026-08-11 22:30:50,506 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:30:51,289 [INFO] --- Full .info Dictionary for RVNL.NS ---Info data has created
+2026-08-11 22:30:51,292 [INFO]                                             Value stocks
+Metric                                                  
+address1                       World Trade Center   RVNL
+address2  Tower A, 6th to 9th Floor Nauroji Nagar   RVNL
+2026-08-11 22:30:51,304 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:30:51,797 [INFO] --- Full .info Dictionary for IRFC.NS ---Info data has created
+2026-08-11 22:30:51,800 [INFO]                                                       Value stocks
+Metric                                                            
+address1                             East Tower, NBCC Place   IRFC
+address2  UG-Floor Bhisham Pitamah Marg Pragati Vihar, L...   IRFC
+2026-08-11 22:30:51,811 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:30:52,431 [INFO] --- Full .info Dictionary for HINDCOPPER.NS ---Info data has created
+2026-08-11 22:30:52,435 [INFO]                                  Value      stocks
+Metric                                            
+address1                  Tamra Bhavan  HINDCOPPER
+address2  1, Ashutosh Chowdhury Avenue  HINDCOPPER
+2026-08-11 22:30:52,454 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:30:53,280 [INFO] --- Full .info Dictionary for GMDCLTD.NS ---Info data has created
+2026-08-11 22:30:53,284 [INFO]                                                       Value   stocks
+Metric                                                              
+address1                                      Khanij Bhavan  GMDCLTD
+address2  132 Feet Ring Road Near Gujarat University Gro...  GMDCLTD
+2026-08-11 22:30:53,297 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:30:53,973 [INFO] --- Full .info Dictionary for RAILTEL.NS ---Info data has created
+2026-08-11 22:30:53,976 [INFO]                                         Value   stocks
+Metric                                                
+address1                 Office Block Tower-2  RAILTEL
+address2  6th Floor Plate-A East Kidwai Nagar  RAILTEL
+2026-08-11 22:30:53,988 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:30:54,613 [INFO] --- Full .info Dictionary for KARURVYSYA.NS ---Info data has created
+2026-08-11 22:30:54,616 [INFO]                                          Value      stocks
+Metric                                                    
+address1                    No. 20, Erode Road  KARURVYSYA
+address2  Central Office Vadivel Nagar, L.N.S.  KARURVYSYA
+2026-08-11 22:30:54,627 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:30:55,125 [INFO] --- Full .info Dictionary for NBCC.NS ---Info data has created
+2026-08-11 22:30:55,130 [INFO]                 Value stocks
+Metric                      
+address1  NBCC Bhawan   NBCC
+address2   Lodhi Road   NBCC
+2026-08-11 22:30:55,148 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:30:56,166 [INFO] --- Full .info Dictionary for TITAGARH.NS ---Info data has created
+2026-08-11 22:30:56,170 [INFO]                               Value    stocks
+Metric                                       
+address1            Titagarh Towers  TITAGARH
+address2  756 Anandapur E.M. Bypass  TITAGARH
+2026-08-11 22:30:56,183 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:30:57,138 [INFO] --- Full .info Dictionary for CRAFTSMAN.NS ---Info data has created
+2026-08-11 22:30:57,141 [INFO]                                            Value     stocks
+Metric                                                     
+address1                          Krishna Towers  CRAFTSMAN
+address2  4th & 5th Floor No.1087, Avinashi Road  CRAFTSMAN
+2026-08-11 22:30:57,154 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:30:57,704 [INFO] --- Full .info Dictionary for IRCON.NS ---Info data has created
+2026-08-11 22:30:57,707 [INFO]                                   Value stocks
+Metric                                        
+address1  Plot No. C-4, District Centre  IRCON
+address2                          Saket  IRCON
+2026-08-11 22:30:57,716 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:30:58,194 [INFO] --- Full .info Dictionary for IRCTC.NS ---Info data has created
+2026-08-11 22:30:58,197 [INFO]                                 Value stocks
+Metric                                      
+address1  Tower-D, World Trade Centre  IRCTC
+address2      4th Floor Nauroji Nagar  IRCTC
+2026-08-11 22:30:58,208 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:30:58,876 [INFO] --- Full .info Dictionary for RITES.NS ---Info data has created
+2026-08-11 22:30:58,879 [INFO]                         Value stocks
+Metric                              
+address1              Shikhar  RITES
+address2  Plot No.1 Sector-29  RITES
+2026-08-11 22:30:58,887 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:30:59,696 [INFO] --- Full .info Dictionary for THELEELA.NS ---Info data has created
+2026-08-11 22:30:59,700 [INFO]                                     Value    stocks
+Metric                                             
+address1   Tower 4, Equinox Business Park  THELEELA
+address2  Third Floor LBS Road Kurla West  THELEELA
+2026-08-11 22:30:59,713 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:31:00,345 [INFO] --- Full .info Dictionary for ASTERDM.NS ---Info data has created
+2026-08-11 22:31:00,347 [INFO]                                               Value   stocks
+Metric                                                      
+address1                  No 7-1-450/20, Plot No-04  ASTERDM
+address2  Mythri Vihar Sanjeev Reddy Nagar Ameerpet  ASTERDM
+2026-08-11 22:31:00,356 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:31:00,854 [INFO] --- Full .info Dictionary for NATIONALUM.NS ---Info data has created
+2026-08-11 22:31:00,857 [INFO]                            Value      stocks
+Metric                                      
+address1            NALCO Bhawan  NATIONALUM
+address2  Plot No. P/1 Nayapalli  NATIONALUM
+2026-08-11 22:31:00,866 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:31:01,644 [INFO] --- Full .info Dictionary for SCI.NS ---Info data has created
+2026-08-11 22:31:01,647 [INFO]                           Value stocks
+Metric                                
+address1         Shipping House    SCI
+address2  245, Madame Cama Road    SCI
+2026-08-11 22:31:01,659 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:31:02,462 [INFO] --- Full .info Dictionary for CASTROLIND.NS ---Info data has created
+2026-08-11 22:31:02,464 [INFO]                                                       Value      stocks
+Metric                                                                 
+address1                         Technopolis Knowledge Park  CASTROLIND
+address2  1st Floor, B wing Mahakali Caves Road Andheri ...  CASTROLIND
+2026-08-11 22:31:02,473 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:31:03,587 [INFO] --- Full .info Dictionary for HUDCO.NS ---Info data has created
+2026-08-11 22:31:03,591 [INFO]                                              Value stocks
+Metric                                                   
+address1                              HUDCO Bhawan  HUDCO
+address2  Core 7-A India Habitat Centre Lodhi Road  HUDCO
+2026-08-11 22:31:03,610 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:31:04,099 [INFO] --- Full .info Dictionary for COFORGE.NS ---Info data has created
+2026-08-11 22:31:04,102 [INFO]                                                       Value   stocks
+Metric                                                              
+address1                                  Plot No TZ 2 & 2A  COFORGE
+address2  Special Economic Zone Sector Tech Zone Greater...  COFORGE
+2026-08-11 22:31:04,112 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:31:05,431 [INFO] --- Full .info Dictionary for FIRSTCRY.NS ---Info data has created
+2026-08-11 22:31:05,435 [INFO]                                                       Value    stocks
+Metric                                                               
+address1                            Rajashree Business Park  FIRSTCRY
+address2  Plot No 114, Survey No 338 Next to Sohrabh Hal...  FIRSTCRY
+2026-08-11 22:31:05,451 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:31:06,621 [INFO] --- Full .info Dictionary for JBMA.NS ---Info data has created
+2026-08-11 22:31:06,624 [INFO]                                  Value stocks
+Metric                                       
+address1                    Plot No. 9   JBMA
+address2  Institutional Area Sector 44   JBMA
+2026-08-11 22:31:06,650 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:31:07,319 [INFO] --- Full .info Dictionary for RPOWER.NS ---Info data has created
+2026-08-11 22:31:07,322 [INFO]                                                       Value  stocks
+Metric                                                             
+address1                                    Reliance Centre  RPOWER
+address2  Ground Floor 19, Walchand Hirachand Marg Balla...  RPOWER
+2026-08-11 22:31:07,331 [INFO] 
+--- Fetching All Financial info Successful---
+2026-08-11 22:31:07,340 [INFO] Fundamentals Data saved of given Stocks for ***RAG Creation*** in dir artifacts/all_fundamental_data.csv 
+2026-08-11 22:31:07,545 [INFO] Content and MetaData Created for RAG Creation
+2026-08-11 22:31:07,546 [INFO] [RAG] Splitting text into chunks ....
+2026-08-11 22:31:07,586 [INFO] [RAG] Created of 3531 chunks.
+2026-08-11 22:31:07,587 [INFO] [RAG] Creating Embeddings (sentence-transformers/all-MiniLM-L6-v2)...
+2026-08-11 22:31:08,703 [INFO] Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-08-11 22:31:17,012 [INFO] [RAG] Building Chroma Index...
+2026-08-11 22:31:34,511 [INFO] [Success] Database saved to ./db_store/chroma_db
+2026-08-11 22:31:34,512 [INFO] --------RAG DataBase Chroma has been Created Successfully--------

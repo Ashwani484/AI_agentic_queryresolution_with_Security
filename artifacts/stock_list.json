@@ -1,0 +1,97 @@
+{
+  "NSE_Stocks": [
+    {
+      "ticker": "MMTC",
+      "name": "MMTC"
+    },
+    {
+      "ticker": "RVNL",
+      "name": "RVNL"
+    },
+    {
+      "ticker": "IRFC",
+      "name": "IRFC"
+    },
+    {
+      "ticker": "HINDCOPPER",
+      "name": "HINDCOPPER"
+    },
+    {
+      "ticker": "GMDCLTD",
+      "name": "GMDCLTD"
+    },
+    {
+      "ticker": "RAILTEL",
+      "name": "RAILTEL"
+    },
+    {
+      "ticker": "KARURVYSYA",
+      "name": "KARURVYSYA"
+    },
+    {
+      "ticker": "NBCC",
+      "name": "NBCC"
+    },
+    {
+      "ticker": "TITAGARH",
+      "name": "TITAGARH"
+    },
+    {
+      "ticker": "CRAFTSMAN",
+      "name": "CRAFTSMAN"
+    },
+    {
+      "ticker": "IRCON",
+      "name": "IRCON"
+    },
+    {
+      "ticker": "IRCTC",
+      "name": "IRCTC"
+    },
+    {
+      "ticker": "RITES",
+      "name": "RITES"
+    },
+    {
+      "ticker": "THELEELA",
+      "name": "THELEELA"
+    },
+    {
+      "ticker": "ASTERDM",
+      "name": "ASTERDM"
+    },
+    {
+      "ticker": "NATIONALUM",
+      "name": "NATIONALUM"
+    },
+    {
+      "ticker": "SCI",
+      "name": "SCI"
+    },
+    {
+      "ticker": "CASTROLIND",
+      "name": "CASTROLIND"
+    },
+    {
+      "ticker": "HUDCO",
+      "name": "HUDCO"
+    },
+  
+    {
+      "ticker": "COFORGE",
+      "name": "COFORGE"
+    },
+    {
+      "ticker": "FIRSTCRY",
+      "name": "FIRSTCRY"
+    },
+    {
+      "ticker": "JBMA",
+      "name": "JBMA"
+    },
+    {
+      "ticker": "RPOWER",
+      "name": "RPOWER"
+    }
+  ]
+}
